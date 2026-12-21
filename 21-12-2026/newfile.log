@@ -1,0 +1,5 @@
+2026-12-21 16:10:15,513 DEBUG: Harmless debug message
+2026-12-21 16:10:15,520 INFO: Just an information
+2026-12-21 16:10:15,520 WARNING: Its a warning
+2026-12-21 16:10:15,520 ERROR: Did you try to divide by zero?
+2026-12-21 16:10:15,520 CRITICAL: Internet is down
