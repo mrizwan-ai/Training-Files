@@ -127,4 +127,4 @@ To retrieve the employees earning above the average salary we would first need t
 
 
 
-***In all the queries the row to_date = '9999-01-01' was used the latest/current records. The tables contain historical records too, so this condition avoids including old salaries or previous department assignments in the analysis. An employee can have multiple salary revisions and may have worked in different departments over time. The to_date = '9999-01-01' identifies the latest/current record, so that only we can consider the employee's current salary and department. ***
+*In all the queries the row to_date = '9999-01-01' was used the latest/current records. The tables contain historical records too, so this condition avoids including old salaries or previous department assignments in the analysis. An employee can have multiple salary revisions and may have worked in different departments over time. The to_date = '9999-01-01' identifies the latest/current record, so that only we can consider the employee's current salary and department. *
