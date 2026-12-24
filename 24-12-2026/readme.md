@@ -37,6 +37,25 @@ The following steps are involved in developing the application:
 
 ## Experiments and Observations
 
+For experimenting with different temperature values we choose 5 values as temperature (0,0.2,0.5,0.7,1.0) keeping the prompt model and other parameters unchanged. The screenshot for each parameter setting have been added below. 
+
+*Prompt Used: Suggest three unique names for a futuristic AI-powered café, each with a short tagline and a one-sentence explanation.*
+
+- Experiment 1: temp= 0
+  ![Experiment 1](t0.png) 
+  
+- Experiment 2: temp= 0.2
+![Experiment 2](t1.png) 
+
+- Experiment 3: temp= 0.5
+![Experiment 3](t2.png) 
+
+- Experiment 4: temp= 0.7
+![Experiment 4](t3.png) 
+
+- Experiment 5: temp= 1.0
+![Experiment 5](t4.png) 
+
 *To be updated with screenshots and observations from experiments using different temperature values.*
 
 
