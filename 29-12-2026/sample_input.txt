@@ -1,0 +1,7 @@
+Prompt 1: Muhammed Rizwan, skills: Python,RAG, education: MSc
+
+Prompt 2: Muhammed Rizwan is an AI Engineer. His skills include Python, SQL and Azure. He holds a master's in AI Engineering. With work experience as a software engineer at Allianz Technologies 
+
+Prompt 3: 
+
+Prompt 4:  
