@@ -1,0 +1,10 @@
+groq
+python-dotenv
+streamlit
+pydantic
+openmeteo-requests
+requests-cache 
+retry-requests 
+numpy 
+pandas
+
