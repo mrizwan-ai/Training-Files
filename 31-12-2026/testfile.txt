@@ -1,0 +1,4 @@
+Hi this is a sample textfile to demonstrate write in file
+Rizwan is 27 years old
+He is from kannur
+File1File2File3
