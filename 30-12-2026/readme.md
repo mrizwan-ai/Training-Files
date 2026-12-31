@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# AI Training :  28-12
+# AI Training :  30-12
 
 ## Morning Session - Theory 
 
